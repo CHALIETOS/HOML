@@ -20,3 +20,8 @@ model = LinearRegression()
 
 model.fit(X, Y)
 
+print("theta_0:", model.intercept_[0])
+print("theta_1:", model.coef_[0][0])
+
+
+
